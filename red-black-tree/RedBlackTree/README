@@ -1,0 +1,241 @@
+# Red Black Tree Implementation in C
+
+## Overview
+This project implements a **Red Black Tree (RBT)** in the C programming language.  
+A Red Black Tree is a self-balancing Binary Search Tree where each node contains an extra bit for color representation (RED or BLACK).  
+The balancing property ensures efficient searching, insertion, and deletion operations with time complexity of **O(log n)**.
+
+---
+
+# Features
+
+- Insert nodes into Red Black Tree
+- Delete nodes from Red Black Tree
+- Search node operation
+- Find minimum value
+- Find maximum value
+- Delete minimum node
+- Delete maximum node
+- Inorder traversal
+- Tree structure visualization
+- Automatic balancing using rotations
+- Red Black Tree property maintenance
+
+---
+
+# Red Black Tree Properties
+
+1. Every node is either RED or BLACK
+2. Root node is always BLACK
+3. All NULL nodes are considered BLACK
+4. RED node cannot have RED child
+5. Every path from root to NULL contains same number of BLACK nodes
+
+---
+
+# Project Structure
+
+```text
+red-black-tree/
+│
+├── main.c
+├── insert.c
+├── rotation.c
+├── delete.c
+├── search.c
+├── min.c
+├── max.c
+├── traversal.c
+├── rbt.h
+├── Makefile
+└── README.md
+
+# Files Description
+
+## main.c
+Contains menu driven program for performing all Red Black Tree operations.
+
+---
+
+## insert.c
+
+Implements:
+- Node creation
+- Insertion operation
+- Insert fix-up logic
+
+---
+
+## rotation.c
+
+Implements:
+- Left rotation
+- Right rotation
+
+---
+
+## delete.c
+
+Implements:
+- Node deletion
+- Successor finding
+- Transplant operation
+- Delete fix-up balancing
+
+---
+
+## search.c
+
+Implements:
+- Search operation
+- Successor finding
+
+---
+
+## min.c
+
+Implements:
+- Find minimum operation
+
+---
+
+## max.c
+
+Implements:
+- Find maximum operation
+
+---
+
+## traversal.c
+
+Implements:
+- Inorder traversal
+- Tree structure printing
+
+---
+
+## rbt.h
+
+Contains:
+- Structure definition
+- Macros
+- Function prototypes
+
+---
+
+# Technologies Used
+
+- C Programming Language
+- GCC Compiler
+- Makefile
+- Linux / Ubuntu Terminal
+
+---
+
+# Compilation Using Makefile
+
+## Compile Project
+
+```bash
+make
+
+# Run Executable
+
+```bash
+./rbt
+```
+
+---
+
+# Remove Object Files and Executable
+
+```bash
+make clean
+```
+
+---
+
+# Sample Menu
+
+```text
+1. Insert
+2. Delete
+3. Find Minimum
+4. Delete Minimum
+5. Find Maximum
+6. Delete Maximum
+```
+
+---
+
+# Example
+
+## Insert Elements
+
+```text
+Input:
+10 20 30 15
+
+Output:
+Balanced Red Black Tree Created
+```
+
+---
+
+# Time Complexity
+
+| Operation        | Time Complexity |
+|------------------|----------------|
+| Insertion        | O(log n)       |
+| Deletion         | O(log n)       |
+| Search           | O(log n)       |
+| Find Minimum     | O(log n)       |
+| Find Maximum     | O(log n)       |
+
+---
+
+# Concepts Used
+
+- Binary Search Tree
+- Self Balancing Trees
+- Tree Rotations
+- Recursion
+- Dynamic Memory Allocation
+- Pointer Manipulation
+
+---
+
+# Learning Outcomes
+
+By completing this project, the following concepts are understood:
+
+- Working of Red Black Trees
+- Self balancing techniques
+- Rotations in trees
+- Recoloring mechanism
+- Efficient searching and deletion
+- Dynamic data structure implementation in C
+
+---
+
+# Future Improvements
+
+- Graphical visualization
+- Level order traversal
+- File handling support
+- Duplicate handling
+- Interactive GUI
+
+---
+
+# Author
+
+Kokila A
+
+---
+
+# Conclusion
+
+This project demonstrates the complete implementation of a Red Black Tree in C with insertion, deletion, searching, balancing, and traversal operations.
+
+The project helps in understanding advanced tree data structures and self-balancing algorithms used in real-world systems.
